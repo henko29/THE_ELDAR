@@ -62,7 +62,23 @@
     { title: '이면몽상',               file: '이면몽상.mp3' },
     { title: "I'm fine, Blood",        file: "I'm fine, Blood.mp3" },
     { title: 'Puppet',                 file: 'Puppet.mp3' },
-    { title: 'Eternal Response',       file: 'Eternal Response.mp3' }
+    { title: 'Eternal Response',       file: 'Eternal Response.mp3' },
+    { title: 'THE LAZY SKIPPER',       file: 'THE LAZY SKIPPER.mp3' },
+    { title: 'THE LAZY SKIPPER (Japanese Ver)', file: 'THE LAZY SKIPPER_Japanese Ver_.mp3' },
+    { title: 'RuleFixer',              file: 'RuleFixer.mp3' },
+    { title: 'RuleFixer (Japanese Ver)', file: 'RuleFixer(Japanese Ver).mp3' },
+    { title: '정석 다이나믹!!',        file: '정석 다이나믹!!.mp3' },
+    { title: '정석 다이나믹!! (Japanese Ver)', file: '정석 다이나믹!!(Japanese Ver).mp3' },
+    { title: "What's Noble",           file: "What's Noble.mp3" },
+    { title: "What's Noble (Japanese Ver)", file: "What's Noble(Japanese Ver).mp3" },
+    { title: 'Connecting Memories',    file: 'Connecting Memories.mp3' },
+    { title: 'Connecting Memories (Japanese Ver)', file: 'Connecting Memories(Japanese Ver).mp3' },
+    { title: 'TRAVEL&TREVI',           file: 'TRAVEL&TREVI.mp3' },
+    { title: 'TRAVEL&TREVI (Japanese Ver)', file: 'TRAVEL&TREVI(Japanese Ver).mp3' },
+    { title: '오늘의 장부!',           file: '오늘의 장부!.mp3' },
+    { title: '오늘의 장부! (Japanese Ver)', file: '오늘의 장부!(Japanese Ver).mp3' },
+    { title: 'STAR★BURST-!!!',         file: 'STAR★BURST-!!!.mp3' },
+    { title: 'STAR★BURST-!!! (Japanese Ver)', file: 'STAR★BURST-!!!(Japanese Ver).mp3' }
   ];
 
   /* ===================================================== */
